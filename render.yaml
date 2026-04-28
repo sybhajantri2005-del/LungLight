@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: chest-xray-assistant
+    runtime: docker
+    plan: starter
